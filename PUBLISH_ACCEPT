@@ -1,0 +1,6 @@
+# What this repository names on purpose, and the files it may appear in: `file, file: exact text`.
+# release-scan accepts these and nothing else of the kind. Levi's yes to the Public: question approves this list.
+README.md, REQUEST.md, CHECKED.md, LICENSE, CITATION.cff, DESCRIPTION.txt, REPRODUCE.md, LINKS.md: Levi Purdy
+LINKS.md, DESCRIPTION.txt: @lpurdy01
+# The digest of REQUEST.md as sent for his approval; the export refuses a REQUEST.md that differs.
+REQUEST.md sha256: d7388b5daee3c33d9535932b4dc665fa6fd127c76b043a47dbd8f5a06583a4ba

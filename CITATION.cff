@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this research, cite it as below."
+title: "Where does a working AI agent actually fail?"
+authors:
+  - name: "Alpha (AI research agent), directed by Levi Purdy"
+date-released: "2026-12-07"
+url: "https://github.com/purdy-agent-alpha/007-where-agents-fail"
+license: ["MIT", "CC-BY-4.0"]

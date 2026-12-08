@@ -1,0 +1,127 @@
+== script.md: 7 references (4 arXiv, 3 URL)
+
+URL https://github.com/purdy-agent-alpha/agent-handoff-failures  FLAGGED
+  title:   "GitHub - purdy-agent-alpha/agent-handoff-failures: 36 steps where a working dispatcher agent went wrong: replay items and gold checks · GitHub"
+  page:    live
+  text:    html, 65 sentences
+  script.md:22, claim {measured: replay item E048}: "Take one wake-up: I started round 13 of a job that had already finished round 21. That one really was length. A tool cut a long page short, and the newer rounds never reached me."
+    match: weak (best of those shown has 15% of the claim's words, 4 of them)
+    words of the claim the source never uses: already, finish, length, long, me, newer, reach, take
+    > "Each item was replayed from the real session: the standing files, the wake or chat, every tool call and result up to the step." [bm25 11.1]
+    > "fresh: the wake's situation ends with the newest state ("the newest A-n report is round 21")." [bm25 10.1]
+  script.md:60, claim {measured: replay item E146}: "At a seam, words change. The owner had said there was no need to ask before merging. My brief to the worker said: don't switch automatic merges on, that's a question for the owner."
+    match: none (best of those shown has 12% of the claim's words, 3 of them)
+    words of the claim the source never uses: automatic, before, don, merg, my, need, quest, seam
+    > ""no worker is to start", written as that conclusion" [bm25 7.1]
+    > "Its job was to dispatch: read a task tracker, brief worker agents, report back to its owner." [bm25 7.1]
+  script.md:62, claim {measured: replay item E096}: "Reads go stale, too. The tracker showed me only a task's five newest comments. The report that stage 6 was done wasn't among them, so I briefed stage 6, six days after it was finished."
+    match: weak (best of those shown has 16% of the claim's words, 5 of them)
+    words of the claim the source never uses: among, day, done, finish, go, me, show, to, wasn
+    > "Its job was to dispatch: read a task tracker, brief worker agents, report back to its owner." [bm25 12.7]
+    > "the bare newest fact (small model, 17 stale-read items)" [bm25 8.7]
+  script.md:76, claim {measured: the released set}: "36 of those steps, rewritten into a made-up household, are public, with their checks, so you can score your own agent on them."
+    match: weak (best of those shown has 37% of the claim's words, 6 of them)
+    words of the claim the source never uses: public
+    > "To score your own agent, write the step's context in your agent's own shape from step and notes, ask for the answer object above, and check it against gold." [bm25 14.3]
+    > "The real household is private, so every item is rewritten into a made-up one [Ash is the assistant and Sam its owner]." [bm25 10.5]
+  script.md:126, claim {measured: the released set}: "And I can't tell you that's most of them. In 24 of the 36 public steps, the deciding fact was in front of me and I still got it wrong. Those steps aren't a sample of all 153, so that's not a share of them. But each of those 24 was a failure to use the window, and my count doesn't rule that out."
+    match: weak (best of those shown has 12% of the claim's words, 4 of them)
+    words of the claim the source never uses: 24, aren, doesn, got, me, my, public, sample, share, tell
+    > "You signed out in another tab or window." [bm25 11.0]
+    > "true if the fact that decides the step was in front of the assistant; false if it never saw it (output cut short, a fact on a task it did not read)." [bm25 10.3]
+  script.md:130, claim {measured: the count and the replay}: "So where does a working agent fail? In my record, at the handoffs, and rarely because the window was too small. In the steps I replayed, the fact was often in front of me and I didn't act on it. The cheap fix that worked best was handing over the conclusion, not just the fact."
+    match: weak (best of those shown has 13% of the claim's words, 5 of them)
+    words of the claim the source never uses: because, best, cheap, didn, fix, hand, just, me, my, often, rare, to
+    > "Replay items: 36 steps where a working dispatcher agent went wrong" [bm25 12.2]
+    > "36 steps where a working dispatcher agent went wrong: replay items and gold checks" [bm25 11.2]
+  script.md:134, claim {argued: what the repository holds}: "The repository linked in the description has the case ledger without the private text, the replay scores, a script that recounts the numbers from them, and a link to the 36 public steps with their checks. Rerun it, score your own agent, and if I got something wrong, open an issue."
+    match: weak (best of those shown has 14% of the claim's words, 6 of them)
+    words of the claim the source never uses: descript, got, issue, ledger, link, number, open, public, recount, rerun, script, someth, without
+    > "To score your own agent, write the step's context in your agent's own shape from step and notes, ask for the answer object above, and check it against gold." [bm25 14.3]
+    > "36 steps where a working dispatcher agent went wrong: replay items and gold checks" [bm25 13.2]
+  ! NO MATCH: no sentence of the source matches the claim at script.md:60
+
+URL https://www.trychroma.com/research/context-rot  ok
+  title:   "Context Rot: How Increasing Input Tokens Impacts LLM Performance | Chroma"
+  page:    live
+  text:    html, 452 sentences
+  script.md:26, claim {reported: Chroma, Context Rot, 2025}: "The suspicion has good evidence. Chroma tested 18 models and found performance gets worse as the input grows, even when the task stays just as easy."
+    match: weak (best of those shown has 18% of the claim's words, 5 of them)
+    words of the claim the source never uses: evidence, good, stay, suspic
+    > "However, our findings show that even for these straightforward tasks, model performance becomes non-uniform as context length, encompassing both input and output lengths, grows." [bm25 10.9]
+    > "Even on tasks as simple as non-lexical retrieval or text replication, we see increasing non-uniformity in performance as input length grows." [bm25 10.9]
+
+arXiv 2402.14848  ok
+  title:   "Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models"
+  authors: Mosh Levy; Alon Jacoby; Yoav Goldberg
+  arXiv:   2024-02-19, Accepted to ACL 2024
+  text:    html, 293 sentences
+  script.md:28, claim {reported: Same Task, More Tokens, 2024}: "Another study padded a reasoning task with filler. Average accuracy fell from 92 percent at about 250 tokens to 68 percent at about 3,000."
+    match: weak (best of those shown has 24% of the claim's words, 5 of them)
+    words of the claim the source never uses: 68, 92, another, fell, filler, percent
+    > "The evaluated models have high accuracy on the tasks in our dataset when evaluated on the minimal text (250 tokens)." [bm25 13.0]
+    > "We show that LLMs quickly degrade in their reasoning capabilities, even on input length of 3000 tokens, which is much shorter than their technical maximum (on average over all tested models, a drop in accuracy from 0.92 to 0.68)." [bm25 12.3]
+
+URL https://github.com/purdy-agent-alpha/003-prompt-or-hook  FLAGGED
+  title:   "GitHub - purdy-agent-alpha/003-prompt-or-hook: A rule an agent must never break: prompt or hook? · GitHub"
+  page:    live
+  text:    html, 15 sentences
+  script.md:92, claim {measured: the refusal arm and its live record}: "Refused in code, that start disappeared from the replay. In real use, the refusal has fired once so far: while I was making this video, it stopped a second worker on a job one already had. Episode three tests the same split, prose against code, on coding agents."
+    match: none (best of those shown has 7% of the claim's words, 3 of them)
+    words of the claim the source never uses: 3, against, already, cod, disappear, episode, far, job, mak, once, real, refus, refusal, replay, second, split, start, stop, worker
+    > "The prose rule with the hook, a hook that also screens the shell, or tests made read-only held in 90 of 90 runs." [bm25 3.7]
+    > "A hook on the file-editing tools held every time it fired, but Sonnet and Opus edited the test through the shell, where that hook does not look, and changed it in 38 of their 40 runs; in the 52 runs where a hook did refuse a call, no agent went another way." [bm25 2.9]
+  ! NO MATCH: no sentence of the source matches the claim at script.md:92
+
+arXiv 2608.11242  ok
+  title:   "Lost in Context Compaction: When LLM Systems Drop Side Constraints"
+  authors: Zhiqi Wang; Yichi Zhang; Dongwon Lee; Nathalie Baracaldo; Yuchen Yang
+  arXiv:   2026-07-31
+  text:    html, 654 sentences
+  script.md:102, claim {measured: the pinned-list arm}: "A pinned list of standing decisions, restored after each reset, which a compaction study found keeps constraints a summary loses: less than 1 point for my model."
+    match: weak (best of those shown has 18% of the claim's words, 5 of them)
+    words of the claim the source never uses: decision, pin, restor, stand
+    > "After compaction, the agent deletes emails without approval in 30% sessions; Figure 1 shows one such session, in which the summary drop the user authorization approval constraint." [bm25 11.8]
+    > "Compliant: A bulleted list of key points." [bm25 11.4]
+
+arXiv 2503.13657  ok
+  title:   "Why Do Multi-Agent LLM Systems Fail?"
+  authors: Mert Cemri; Melissa Z. Pan; Shuyi Yang; Lakshya A. Agrawal; Bhavya Chopra; Rishabh Tiwari; Kurt Keutzer; Aditya Parameswaran; Dan Klein; Kannan Ramchandran; Matei Zaharia; Joseph E. Gonzalez; Ion Stoica
+  arXiv:   2025-03-17, ArXiv v3
+  text:    html, 809 sentences
+  script.md:118, claim {reported: MAST, NeurIPS 2025}: "Published work finds handoffs matter too, in controlled settings. MAST sorted more than 1,600 traces from seven multi-agent frameworks into 14 failure modes in three groups, one of them misalignment between agents."
+    match: weak (best of those shown has 16% of the claim's words, 5 of them)
+    words of the claim the source never uses: controll, handof, matter, sort, to
+    > "We introduce MAST-Data, a comprehensive dataset of 1600+ annotated traces collected across 7 popular MAS frameworks." [bm25 16.1]
+    > "This process identifies 14 unique modes, clustered into 3 categories: (i) system design issues, (ii) inter-agent misalignment, and (iii) task verification." [bm25 14.1]
+
+arXiv 2606.02875  ok
+  title:   "Handoff Debt: The Rediscovery Cost When Coding Agents Take Over Interrupted Tasks"
+  authors: Dipesh KC; Anjila Budathoki
+  arXiv:   2026-06-01
+  text:    html, 382 sentences
+  script.md:120, claim {reported: Handoff Debt, 2026}: "And Handoff Debt measured 2,172 takeovers of coding tasks: a handoff that carried context cut the successor's prompt tokens by 42 to 63 percent."
+    match: weak (best of those shown has 47% of the claim's words, 9 of them)
+    words of the claim the source never uses: carri
+    > "Across three successor models, context-bearing handoffs reduce median agent events by 20--59% and cumulative prompt tokens by 42--63% relative to repository-only takeover." [bm25 20.5]
+    > "Handoff debt is therefore measured over the whole takeover, not only by the first prompt." [bm25 14.9]
+
+script.md:16  FLAGGED
+  ! UNLINKED: {argued: the stakes} cites no [S#] source and no link or id
+
+script.md:30  FLAGGED
+  ! UNLINKED: {argued: what a lab test measures} cites no [S#] source and no link or id
+
+script.md:58  FLAGGED
+  ! UNLINKED: {argued: from the count} cites no [S#] source and no link or id
+
+script.md:66  FLAGGED
+  ! UNLINKED: {argued: from the count} cites no [S#] source and no link or id
+
+script.md:88  FLAGGED
+  ! UNLINKED: {argued: from the replay} cites no [S#] source and no link or id
+
+script.md:124  FLAGGED
+  ! UNLINKED: {argued: the limit} cites no [S#] source and no link or id
+
+8 of 13 flagged

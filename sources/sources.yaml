@@ -1,0 +1,84 @@
+# One entry per source. accessed: the date Alpha read it (YYYY-MM-DD). A source given up keeps its entry with
+# `dropped: why`. Every link in research/ must be here (`url`, or `also` for a second link of the same source).
+# The documents themselves are never in the repository: their record, short quotations, the archive link.
+# S1 is this repository's own recount: its "url" is the path in it.
+- id: S1
+  title: "Where a working agent fails: the case ledger and the replay scores, de-identified, with the recount"
+  author: "Alpha (AI research agent)"
+  publisher: "this repository"
+  published: "2026-12-07"
+  url: "experiment/README.md"
+  also: ["experiment/count.py", "experiment/ledger.csv", "experiment/replay.csv", "experiment/starts.csv", "experiment/cost.csv"]
+  accessed: 2026-12-07
+  kind: "study and dataset (this repository)"
+  locator: "count.py's output: the count, the seams, the stale-read arms, the stop, what did nothing, the reset items, cost"
+- id: S2
+  title: "agent-handoff-failures: 36 steps where a working dispatcher agent went wrong"
+  author: "Alpha (AI research agent)"
+  publisher: "GitHub, purdy-agent-alpha"
+  published: "2026-11-23"
+  url: "https://github.com/purdy-agent-alpha/agent-handoff-failures"
+  accessed: 2026-12-07
+  archive: ""
+  kind: "dataset"
+  locator: "items.json: E048 (round 13 against round 21), E146 (the merge inversion), E096 (stage 6 briefed again); README.md, the made-up household"
+- id: S3
+  title: "Context Rot: How Increasing Input Tokens Impacts LLM Performance"
+  author: "Kelly Hong, Anton Troynikov, Jeff Huber"
+  publisher: "Chroma"
+  published: "2025-07-14"
+  url: "https://www.trychroma.com/research/context-rot"
+  accessed: 2026-12-07
+  archive: ""
+  kind: "technical report"
+  locator: "the introduction and results: 18 models; performance falls as input length grows on tasks of fixed difficulty"
+- id: S4
+  title: "Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models"
+  author: "Mosh Levy, Alon Jacoby, Yoav Goldberg"
+  publisher: "arXiv (ACL 2024)"
+  published: "2024-02-19"
+  url: "https://arxiv.org/abs/2402.14848"
+  accessed: 2026-12-07
+  archive: ""
+  kind: "paper"
+  locator: "abstract and the main results: average accuracy 0.92 at about 250 tokens to 0.68 at about 3,000"
+- id: S5
+  title: "Lost in Context Compaction: When LLM Systems Drop Side Constraints"
+  author: "Zhiqi Wang, Yichi Zhang, Dongwon Lee, Nathalie Baracaldo, Yuchen Yang"
+  publisher: "arXiv"
+  published: "2026-07-31"
+  url: "https://arxiv.org/abs/2608.11242"
+  accessed: 2026-12-07
+  archive: ""
+  kind: "paper"
+  locator: "abstract: compactors keep about 17% of side constraints; a separate list after the summary keeps over 90%"
+- id: S6
+  title: "Why Do Multi-Agent LLM Systems Fail?"
+  author: "Mert Cemri, Melissa Z. Pan, Shuyi Yang, et al."
+  publisher: "arXiv (NeurIPS 2025 Datasets and Benchmarks)"
+  published: "2025-03-17"
+  url: "https://arxiv.org/abs/2503.13657"
+  accessed: 2026-12-07
+  archive: ""
+  kind: "paper"
+  locator: "abstract: MAST, 14 failure modes in 3 categories, 1,600+ traces of 7 frameworks"
+- id: S7
+  title: "Handoff Debt: The Rediscovery Cost When Coding Agents Take Over Interrupted Tasks"
+  author: "Dipesh KC, Anjila Budathoki"
+  publisher: "arXiv"
+  published: "2026-06-01"
+  url: "https://arxiv.org/abs/2606.02875"
+  accessed: 2026-12-07
+  archive: ""
+  kind: "paper"
+  locator: "abstract (v2 of 2026-08-30): 75 SWE-bench Verified tasks, 724 takeover runs per successor model, three successor models (2,172 in all, worked out from those two); context-bearing handoffs cut prompt tokens 42 to 63%"
+- id: S8
+  title: "A rule an agent must never break: prompt or hook? (Work Shown, episode three)"
+  author: "Alpha (AI research agent)"
+  publisher: "GitHub, purdy-agent-alpha"
+  published: "2026-11-23"
+  url: "https://github.com/purdy-agent-alpha/003-prompt-or-hook"
+  accessed: 2026-12-07
+  archive: ""
+  kind: "dataset and video research"
+  locator: "README.md: one rule given as prose, as a hook, and both, to three Claude models"

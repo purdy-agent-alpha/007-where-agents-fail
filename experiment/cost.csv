@@ -1,0 +1,6 @@
+model_route,calls,mean_cost_usd,source_run
+haiku-openrouter-reasoning-off,210,0.00198,2026-11-09-or-anthropic_claude-haiku-5.5-default-base5
+haiku-claudecode-low,258,0.0034,2026-11-09-sub-haiku-low
+sonnet-low,132,0.04164,2026-11-09-sub-sonnet-low
+opus-low,132,0.07769,2026-11-09-sub-opus-low
+fable-low,88,0.25799,2026-11-09-sub-fable-low
